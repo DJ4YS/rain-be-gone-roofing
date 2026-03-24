@@ -1,0 +1,1426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rain Be Gone Roofing | San Antonio, TX Roofing Contractor</title>
+  <meta name="description" content="Rain Be Gone Roofing — San Antonio's trusted local roofer. Roof replacement, leak repair, storm damage, insurance claims, metal roofing & more. Free inspections." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;500;600;700&family=Lato:ital,wght@0,300;0,400;0,700;1,300&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink:        #060708;
+      --dark:       #0C0D10;
+      --charcoal:   #131519;
+      --slate:      #1B1E24;
+      --iron:       #2C3340;
+      --steel:      #7A96AB;
+      --mist:       #A8BDC8;
+      --amber:      #F0BE00;
+      --amber-lt:   #F8D020;
+      --amber-glow: rgba(240,190,0,.18);
+      --white:      #F5F1EB;
+      --pure:       #FFFFFF;
+      --border:     rgba(255,255,255,.08);
+      --shadow:     0 8px 40px rgba(0,0,0,.6);
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Lato', sans-serif;
+      background: var(--dark);
+      color: var(--white);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    /* grain */
+    body::after {
+      content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 9999;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      opacity: .028;
+    }
+
+    /* ── EMERGENCY BANNER ─────────────────────────────────────────── */
+    .emergency {
+      background: var(--amber);
+      padding: 11px 5%;
+      text-align: center;
+      position: relative;
+    }
+    .emergency p {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700; font-size: .95rem; letter-spacing: .04em;
+      color: var(--ink);
+    }
+    .emergency a { color: var(--ink); font-weight: 900; text-decoration: underline; }
+    .emergency .pulse {
+      display: inline-block;
+      width: 8px; height: 8px; border-radius: 50%;
+      background: var(--ink); margin-right: 10px;
+      animation: blink 1.2s ease-in-out infinite;
+      vertical-align: middle;
+    }
+    @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+
+    /* ── NAV ─────────────────────────────────────────────────────── */
+    nav {
+      position: sticky; top: 0; z-index: 999;
+      background: var(--ink);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 5%; height: 70px;
+      border-bottom: 1px solid rgba(240,190,0,.2);
+    }
+    .nav-logo {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.55rem; letter-spacing: .06em;
+      color: var(--white); text-decoration: none;
+    }
+    .nav-logo em { color: var(--amber); font-style: normal; }
+    .nav-links { display: flex; gap: 32px; list-style: none; }
+    .nav-links a {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 600; font-size: .88rem; letter-spacing: .1em;
+      text-transform: uppercase; color: var(--mist);
+      text-decoration: none; transition: color .2s;
+    }
+    .nav-links a:hover { color: var(--amber); }
+    .nav-cta {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700; font-size: .92rem; letter-spacing: .08em; text-transform: uppercase;
+      background: var(--amber); color: var(--ink);
+      padding: 10px 24px; border-radius: 3px;
+      text-decoration: none; transition: background .2s, transform .15s;
+      white-space: nowrap;
+    }
+    .nav-cta:hover { background: var(--amber-lt); transform: translateY(-1px); }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+    .hamburger span { display: block; width: 25px; height: 2px; background: var(--white); }
+    .mobile-menu {
+      display: none; flex-direction: column;
+      background: var(--ink); padding: 22px 5%;
+      border-bottom: 1px solid var(--border); gap: 16px;
+    }
+    .mobile-menu a {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+      color: var(--mist); text-decoration: none; font-size: 1.1rem;
+    }
+    .mobile-menu .m-cta {
+      background: var(--amber); color: var(--ink);
+      padding: 12px 20px; border-radius: 3px; text-align: center;
+      font-weight: 700;
+    }
+
+    /* ── HERO ─────────────────────────────────────────────────────── */
+    .hero {
+      min-height: 100vh;
+      background: var(--ink);
+      position: relative; overflow: hidden;
+      display: flex; align-items: center;
+      padding: 90px 5% 70px;
+    }
+    .hero-bg-lines {
+      position: absolute; inset: 0; pointer-events: none;
+      background: repeating-linear-gradient(
+        -72deg,
+        transparent 0, transparent 38px,
+        rgba(255,255,255,.014) 38px, rgba(255,255,255,.014) 39px
+      );
+    }
+    .hero-roof-bg {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      pointer-events: none;
+    }
+    #rain-canvas {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      pointer-events: none; z-index: 1;
+    }
+    .hero-inner {
+      position: relative; z-index: 2;
+      display: grid; grid-template-columns: 1.1fr .9fr;
+      gap: 72px; align-items: center;
+      width: 100%; max-width: 1260px; margin: 0 auto;
+    }
+    .hero-eyebrow {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700; font-size: .78rem; letter-spacing: .22em;
+      text-transform: uppercase; color: var(--amber);
+      display: flex; align-items: center; gap: 14px; margin-bottom: 18px;
+    }
+    .hero-eyebrow::before { content: ''; display: block; width: 38px; height: 1px; background: var(--amber); }
+    .hero h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(3.8rem, 8vw, 7rem);
+      letter-spacing: .03em; line-height: .96;
+      color: var(--white); margin-bottom: 26px;
+    }
+    .hero h1 .amber { color: var(--amber); }
+    .hero h1 .block { display: block; }
+    .hero-sub {
+      font-size: 1rem; font-weight: 300;
+      color: var(--mist); max-width: 500px;
+      margin-bottom: 38px; line-height: 1.8;
+    }
+    .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 52px; }
+    .btn-amber {
+      background: var(--amber); color: var(--ink);
+      padding: 14px 36px; border-radius: 3px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700; font-size: 1.05rem; letter-spacing: .08em; text-transform: uppercase;
+      text-decoration: none; transition: transform .2s, background .2s;
+      box-shadow: 0 4px 28px rgba(232,121,26,.38);
+    }
+    .btn-amber:hover { background: var(--amber-lt); transform: translateY(-3px); }
+    .btn-ghost {
+      border: 1.5px solid rgba(255,255,255,.3); color: var(--white);
+      padding: 13px 30px; border-radius: 3px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700; font-size: 1.05rem; letter-spacing: .08em; text-transform: uppercase;
+      text-decoration: none; transition: border-color .2s, background .2s;
+    }
+    .btn-ghost:hover { border-color: rgba(255,255,255,.7); background: rgba(255,255,255,.06); }
+    .hero-stats {
+      display: flex; gap: 0;
+      border-top: 1px solid var(--border); padding-top: 32px;
+    }
+    .hero-stat { padding-right: 36px; }
+    .hero-stat + .hero-stat {
+      padding-left: 36px;
+      border-left: 1px solid var(--border);
+    }
+    .hero-stat-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2.8rem; letter-spacing: .04em;
+      color: var(--amber); line-height: 1;
+    }
+    .hero-stat-lbl {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: .75rem; font-weight: 600; letter-spacing: .14em;
+      text-transform: uppercase; color: var(--steel); margin-top: 4px;
+    }
+
+    /* hero form card */
+    .hero-form-card {
+      background: var(--charcoal);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--amber);
+      border-radius: 4px;
+      padding: 38px 34px;
+    }
+    .hfc-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.9rem; letter-spacing: .05em;
+      color: var(--white); margin-bottom: 6px;
+    }
+    .hfc-sub {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 500; font-size: .82rem; letter-spacing: .1em;
+      text-transform: uppercase; color: var(--steel); margin-bottom: 26px;
+    }
+    .frow { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .fg { display: flex; flex-direction: column; gap: 5px; margin-bottom: 13px; }
+    .fg label {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: .72rem; font-weight: 700; letter-spacing: .12em;
+      text-transform: uppercase; color: var(--steel);
+    }
+    .fg input, .fg select, .fg textarea {
+      background: var(--slate); border: 1px solid rgba(255,255,255,.1);
+      border-radius: 3px; padding: 10px 13px;
+      font-family: 'Lato', sans-serif; font-size: .9rem;
+      color: var(--white); outline: none;
+      transition: border-color .2s;
+    }
+    .fg input::placeholder, .fg textarea::placeholder { color: var(--iron); }
+    .fg input:focus, .fg select:focus, .fg textarea:focus { border-color: var(--amber); }
+    .fg select option { background: var(--slate); }
+    .fg textarea { resize: vertical; min-height: 90px; }
+    .btn-submit-hero {
+      width: 100%; background: var(--amber); color: var(--ink);
+      border: none; border-radius: 3px; padding: 14px;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.2rem; letter-spacing: .1em;
+      cursor: pointer; transition: background .2s, transform .15s;
+      margin-top: 4px;
+    }
+    .btn-submit-hero:hover { background: var(--amber-lt); transform: translateY(-2px); }
+
+    /* ── TRUST TICKER ─────────────────────────────────────────────── */
+    .ticker-wrap {
+      background: var(--charcoal);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 0; overflow: hidden;
+    }
+    .ticker-track {
+      display: flex; align-items: center; width: max-content;
+      animation: scroll 28s linear infinite;
+    }
+    .ticker-track:hover { animation-play-state: paused; }
+    @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    .t-item {
+      display: flex; align-items: center; gap: 10px;
+      padding: 0 36px; white-space: nowrap;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 600; font-size: .82rem; letter-spacing: .1em;
+      text-transform: uppercase; color: var(--mist);
+    }
+    .t-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--amber); flex-shrink: 0; }
+
+    /* ── SECTIONS COMMON ──────────────────────────────────────────── */
+    .section { padding: 96px 5%; }
+    .section.dark { background: var(--charcoal); }
+    .section.darker { background: var(--ink); }
+    .section.light-dark { background: var(--slate); }
+    .eyebrow {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700; font-size: .72rem; letter-spacing: .22em;
+      text-transform: uppercase; color: var(--amber); margin-bottom: 14px;
+      display: flex; align-items: center; gap: 14px;
+    }
+    .eyebrow::before { content: ''; display: block; width: 30px; height: 1px; background: var(--amber); }
+    .sh {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(2.8rem, 5vw, 4.2rem);
+      letter-spacing: .04em; line-height: 1;
+      color: var(--white); margin-bottom: 20px;
+    }
+    .sp {
+      font-size: .98rem; font-weight: 300; color: var(--steel);
+      line-height: 1.8; max-width: 520px; margin-bottom: 52px;
+    }
+    .center { text-align: center; }
+    .center .sp { margin-left: auto; margin-right: auto; }
+    .center .eyebrow { justify-content: center; }
+    .center .eyebrow::before { display: none; }
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .65s ease, transform .65s ease; }
+    .reveal.vis { opacity: 1; transform: none; }
+    .d1 { transition-delay: .08s; } .d2 { transition-delay: .16s; }
+    .d3 { transition-delay: .24s; } .d4 { transition-delay: .32s; }
+    .d5 { transition-delay: .4s; }  .d6 { transition-delay: .48s; }
+
+    /* ── SERVICES ─────────────────────────────────────────────────── */
+    .svc-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 1px; background: var(--border);
+      border: 1px solid var(--border);
+    }
+    .svc-card {
+      background: var(--charcoal); padding: 38px 32px;
+      position: relative; overflow: hidden; transition: background .25s;
+    }
+    .svc-card::after {
+      content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 2px;
+      background: var(--amber); transform: scaleX(0); transform-origin: left;
+      transition: transform .3s ease;
+    }
+    .svc-card:hover { background: var(--slate); }
+    .svc-card:hover::after { transform: scaleX(1); }
+    .svc-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 4rem; letter-spacing: .04em; line-height: 1;
+      color: rgba(255,255,255,.05); margin-bottom: 10px;
+      transition: color .25s;
+    }
+    .svc-card:hover .svc-num { color: var(--amber-glow); }
+    .svc-card h3 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.4rem; letter-spacing: .06em;
+      color: var(--white); margin-bottom: 12px;
+    }
+    .svc-card p { font-size: .88rem; font-weight: 300; color: var(--steel); line-height: 1.75; }
+    .svc-icon { font-size: 1.8rem; margin-bottom: 14px; }
+
+    /* ── OFFER BAND ───────────────────────────────────────────────── */
+    .offer-band {
+      background: var(--amber);
+      padding: 52px 5%;
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 28px;
+    }
+    .offer-band h2 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+      letter-spacing: .04em; color: var(--ink); line-height: 1.05;
+    }
+    .offer-band p { font-size: .92rem; color: rgba(12,17,25,.7); margin-top: 8px; max-width: 560px; }
+    .btn-dark {
+      background: var(--ink); color: var(--amber);
+      padding: 16px 38px; border-radius: 3px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700; font-size: 1.05rem; letter-spacing: .08em; text-transform: uppercase;
+      text-decoration: none; white-space: nowrap; transition: background .2s;
+      flex-shrink: 0;
+    }
+    .btn-dark:hover { background: var(--charcoal); }
+
+    /* ── WHY US ───────────────────────────────────────────────────── */
+    .why-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 2px;
+      background: var(--border);
+    }
+    .why-card {
+      background: var(--charcoal); padding: 42px 38px;
+      border-left: 3px solid transparent;
+      transition: border-color .2s, background .2s;
+    }
+    .why-card:hover { border-color: var(--amber); background: var(--slate); }
+    .why-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 3.5rem; letter-spacing: .06em;
+      color: var(--amber-glow); line-height: 1; margin-bottom: 14px;
+    }
+    .why-card h3 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.55rem; letter-spacing: .05em;
+      color: var(--white); margin-bottom: 14px;
+    }
+    .why-card p { font-size: .9rem; font-weight: 300; color: var(--steel); line-height: 1.8; }
+
+    /* ── TESTIMONIALS ─────────────────────────────────────────────── */
+    .testi-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+    }
+    .testi-card {
+      background: var(--charcoal); border: 1px solid var(--border);
+      padding: 34px 30px; border-radius: 3px; position: relative;
+      transition: border-color .25s, transform .25s;
+    }
+    .testi-card:hover { border-color: rgba(232,121,26,.4); transform: translateY(-4px); }
+    .tq {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 5rem; line-height: .7; color: var(--amber);
+      opacity: .25; margin-bottom: 8px;
+    }
+    .t-stars { color: var(--amber); font-size: 1rem; margin-bottom: 14px; letter-spacing: 2px; }
+    .t-text { font-size: .88rem; font-weight: 300; font-style: italic; color: var(--mist); line-height: 1.8; margin-bottom: 22px; }
+    .t-rev { display: flex; align-items: center; gap: 12px; padding-top: 18px; border-top: 1px solid var(--border); }
+    .t-av {
+      width: 42px; height: 42px; border-radius: 2px;
+      background: var(--slate); border: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700; font-size: .9rem; color: var(--amber); flex-shrink: 0;
+    }
+    .t-name { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: .92rem; color: var(--white); letter-spacing: .04em; }
+    .t-loc { font-size: .78rem; color: var(--steel); margin-top: 2px; }
+
+    /* ── FAQ ──────────────────────────────────────────────────────── */
+    .faq-list { max-width: 820px; margin: 0 auto; }
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+      overflow: hidden;
+    }
+    .faq-q {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 600; font-size: 1.08rem; letter-spacing: .04em;
+      color: var(--white); cursor: pointer;
+      display: flex; justify-content: space-between; align-items: center; gap: 20px;
+      padding: 24px 0;
+    }
+    .faq-ic {
+      width: 28px; height: 28px; border-radius: 2px;
+      border: 1px solid rgba(255,255,255,.18);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.2rem; color: var(--mist); flex-shrink: 0;
+      transition: background .2s, border-color .2s, transform .3s;
+    }
+    .faq-item.open .faq-ic { transform: rotate(45deg); background: var(--amber); border-color: var(--amber); color: var(--ink); }
+    .faq-a {
+      font-size: .9rem; font-weight: 300; color: var(--steel);
+      line-height: 1.8; max-height: 0; overflow: hidden;
+      transition: max-height .35s ease, padding .35s ease;
+    }
+    .faq-item.open .faq-a { max-height: 300px; padding-bottom: 24px; }
+
+    /* ── SERVICE AREAS ────────────────────────────────────────────── */
+    .areas-pills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .area-pill {
+      background: rgba(255,255,255,.05);
+      border: 1px solid rgba(255,255,255,.12);
+      color: var(--mist); padding: 9px 22px; border-radius: 2px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 600; font-size: .85rem; letter-spacing: .08em; text-transform: uppercase;
+      transition: background .2s, border-color .2s, color .2s; cursor: default;
+    }
+    .area-pill:hover { background: var(--amber-glow); border-color: var(--amber); color: var(--white); }
+
+    /* ── CONTACT ──────────────────────────────────────────────────── */
+    .contact-wrap {
+      display: grid; grid-template-columns: 1fr 1.2fr;
+      gap: 80px; align-items: start;
+      max-width: 1200px; margin: 0 auto;
+    }
+    .contact-info .sh { margin-bottom: 10px; }
+    .contact-info .sp { margin-bottom: 36px; }
+    .c-item { display: flex; align-items: flex-start; gap: 16px; margin-bottom: 22px; }
+    .c-icon {
+      width: 44px; height: 44px; border-radius: 3px;
+      background: var(--amber-glow); border: 1px solid rgba(232,121,26,.3);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem; flex-shrink: 0;
+    }
+    .c-text { font-size: .9rem; }
+    .c-text a { color: var(--white); text-decoration: none; font-weight: 700; }
+    .c-text a:hover { color: var(--amber); }
+    .c-text small { display: block; color: var(--steel); font-size: .78rem; margin-top: 2px; }
+    .contact-form-card {
+      background: var(--charcoal);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--amber);
+      padding: 40px 36px; border-radius: 3px;
+    }
+    .cform-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2rem; letter-spacing: .06em;
+      color: var(--white); margin-bottom: 28px;
+    }
+    .btn-submit {
+      width: 100%; background: var(--amber); color: var(--ink);
+      border: none; border-radius: 3px; padding: 15px;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.2rem; letter-spacing: .1em;
+      cursor: pointer; transition: background .2s, transform .15s;
+      margin-top: 6px;
+    }
+    .btn-submit:hover { background: var(--amber-lt); transform: translateY(-2px); }
+
+    /* ── FOOTER ───────────────────────────────────────────────────── */
+    footer { background: var(--ink); padding: 72px 5% 32px; border-top: 1px solid var(--border); }
+    .foot-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 60px; margin-bottom: 52px; }
+    .foot-logo {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.6rem; letter-spacing: .06em; color: var(--white);
+      text-decoration: none; display: block; margin-bottom: 16px;
+    }
+    .foot-logo em { color: var(--amber); font-style: normal; }
+    .foot-p { font-size: .88rem; font-weight: 300; color: var(--steel); line-height: 1.8; max-width: 300px; }
+    .foot-col h4 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700; font-size: .78rem; letter-spacing: .18em;
+      text-transform: uppercase; color: var(--amber); margin-bottom: 20px;
+    }
+    .foot-col ul { list-style: none; }
+    .foot-col ul li { margin-bottom: 10px; }
+    .foot-col ul li a {
+      font-size: .88rem; color: var(--steel); text-decoration: none;
+      transition: color .2s;
+    }
+    .foot-col ul li a:hover { color: var(--white); }
+    .foot-bottom {
+      border-top: 1px solid var(--border);
+      padding-top: 26px;
+      display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 500; font-size: .8rem; letter-spacing: .06em;
+      text-transform: uppercase; color: var(--iron);
+    }
+
+    /* ── RESPONSIVE ───────────────────────────────────────────────── */
+    @media (max-width: 960px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 52px; }
+      .svc-grid { grid-template-columns: repeat(2, 1fr); }
+      .testi-grid { grid-template-columns: repeat(2, 1fr); }
+      .why-grid { grid-template-columns: 1fr; }
+      .contact-wrap { grid-template-columns: 1fr; gap: 52px; }
+      .foot-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 640px) {
+      .nav-links, .nav-cta { display: none; }
+      .hamburger { display: flex; }
+      .svc-grid { grid-template-columns: 1fr; }
+      .testi-grid { grid-template-columns: 1fr; }
+      .frow { grid-template-columns: 1fr; }
+      .offer-band { flex-direction: column; }
+      .foot-grid { grid-template-columns: 1fr; gap: 36px; }
+      .hero-btns { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- EMERGENCY BANNER -->
+<div class="emergency">
+  <p><span class="pulse"></span>Storm damage or active leak? <strong>24/7 Emergency Tarping</strong> available in San Antonio — <a href="tel:+12105550394">Call (210) 555-0394 Now</a></p>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="#"><em>Rain Be Gone</em> Roofing</a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#areas">Areas</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="nav-cta" href="tel:+12105550394">📞 (210) 555-0394</a>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#services" onclick="toggleMenu()">Services</a>
+  <a href="#about" onclick="toggleMenu()">About Us</a>
+  <a href="#testimonials" onclick="toggleMenu()">Reviews</a>
+  <a href="#areas" onclick="toggleMenu()">Service Areas</a>
+  <a href="#contact" onclick="toggleMenu()">Contact</a>
+  <a href="tel:+12105550394" class="m-cta">📞 Call (210) 555-0394</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <svg class="hero-roof-bg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#020304"/>
+        <stop offset="100%" stop-color="#090B10"/>
+      </linearGradient>
+      <linearGradient id="roofL" x1="1" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#1C2028"/>
+        <stop offset="100%" stop-color="#0E1014"/>
+      </linearGradient>
+      <linearGradient id="roofR" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#161A20"/>
+        <stop offset="100%" stop-color="#0C0E12"/>
+      </linearGradient>
+      <linearGradient id="textFade" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%"   stop-color="#060708" stop-opacity="0.96"/>
+        <stop offset="40%"  stop-color="#060708" stop-opacity="0.72"/>
+        <stop offset="68%"  stop-color="#060708" stop-opacity="0.15"/>
+        <stop offset="100%" stop-color="#060708" stop-opacity="0"/>
+      </linearGradient>
+      <clipPath id="lRoof"><polygon points="720,295 415,645 720,645"/></clipPath>
+      <clipPath id="rRoof"><polygon points="720,295 1025,645 720,645"/></clipPath>
+    </defs>
+
+    <!-- Sky -->
+    <rect width="1440" height="900" fill="url(#skyG)"/>
+
+    <!-- Stars -->
+    <circle cx="820" cy="44"  r="1.5" fill="white" opacity=".42"/>
+    <circle cx="960" cy="72"  r="1"   fill="white" opacity=".32"/>
+    <circle cx="1080" cy="28" r="1.5" fill="white" opacity=".38"/>
+    <circle cx="1180" cy="98" r="1"   fill="white" opacity=".28"/>
+    <circle cx="1290" cy="52" r="1.5" fill="white" opacity=".36"/>
+    <circle cx="1360" cy="130"r="1"   fill="white" opacity=".22"/>
+    <circle cx="880"  cy="150"r="1"   fill="white" opacity=".25"/>
+    <circle cx="1040" cy="18" r="1.5" fill="white" opacity=".4"/>
+    <circle cx="1140" cy="162"r="1"   fill="white" opacity=".2"/>
+    <circle cx="1240" cy="190"r="1.5" fill="white" opacity=".3"/>
+    <circle cx="1320" cy="240"r="1"   fill="white" opacity=".18"/>
+    <circle cx="920"  cy="210"r="1.5" fill="white" opacity=".26"/>
+
+    <!-- Background house left -->
+    <rect x="80"  y="660" width="280" height="240" fill="#0A0B0D"/>
+    <polygon points="220,518 60,660 380,660" fill="#101316"/>
+    <g clip-path="url(#lRoof)" transform="translate(-500 198) scale(0.73 0.73)">
+      <line x1="400" y1="618" x2="720" y2="618" stroke="#1A1E26" stroke-width="2"/>
+      <line x1="400" y1="596" x2="720" y2="596" stroke="#1A1E26" stroke-width="2"/>
+      <line x1="400" y1="574" x2="720" y2="574" stroke="#1A1E26" stroke-width="1.8"/>
+      <line x1="400" y1="552" x2="720" y2="552" stroke="#1A1E26" stroke-width="1.8"/>
+      <line x1="400" y1="530" x2="720" y2="530" stroke="#1A1E26" stroke-width="1.6"/>
+    </g>
+    <rect x="290" y="558" width="30" height="90" fill="#0C0E11"/>
+    <rect x="283" y="550" width="44" height="14" fill="#161A20"/>
+
+    <!-- Background house right -->
+    <rect x="1080" y="675" width="300" height="225" fill="#090A0C"/>
+    <polygon points="1230,535 1065,675 1395,675" fill="#0E1115"/>
+    <rect x="1290" y="574" width="28" height="88" fill="#0C0D10"/>
+    <rect x="1284" y="566" width="40" height="13" fill="#151820"/>
+
+    <!-- Main house walls -->
+    <rect x="435" y="645" width="590" height="255" fill="#0C0E11"/>
+
+    <!-- Main roof left slope -->
+    <polygon points="720,295 415,645 720,645" fill="url(#roofL)"/>
+    <!-- Shingle rows left (clipped) -->
+    <g clip-path="url(#lRoof)" stroke="#1E2330" stroke-linecap="butt">
+      <line x1="400" y1="640" x2="720" y2="640" stroke-width="2"/>
+      <line x1="400" y1="618" x2="720" y2="618" stroke-width="1.8"/>
+      <line x1="400" y1="596" x2="720" y2="596" stroke-width="1.8"/>
+      <line x1="400" y1="574" x2="720" y2="574" stroke-width="1.8"/>
+      <line x1="400" y1="552" x2="720" y2="552" stroke-width="1.8"/>
+      <line x1="400" y1="530" x2="720" y2="530" stroke-width="1.5"/>
+      <line x1="400" y1="508" x2="720" y2="508" stroke-width="1.5"/>
+      <line x1="400" y1="486" x2="720" y2="486" stroke-width="1.5"/>
+      <line x1="400" y1="464" x2="720" y2="464" stroke-width="1.5"/>
+      <line x1="400" y1="442" x2="720" y2="442" stroke-width="1.3"/>
+      <line x1="400" y1="420" x2="720" y2="420" stroke-width="1.3"/>
+      <line x1="400" y1="398" x2="720" y2="398" stroke-width="1.3"/>
+      <line x1="400" y1="376" x2="720" y2="376" stroke-width="1.2"/>
+      <line x1="400" y1="354" x2="720" y2="354" stroke-width="1.2"/>
+      <line x1="400" y1="332" x2="720" y2="332" stroke-width="1.1"/>
+      <line x1="400" y1="310" x2="720" y2="310" stroke-width="1"/>
+      <!-- Vertical stagger slots -->
+      <line x1="555" y1="596" x2="555" y2="618" stroke-width="1" stroke="#242A36"/>
+      <line x1="590" y1="574" x2="590" y2="596" stroke-width="1" stroke="#242A36"/>
+      <line x1="540" y1="618" x2="540" y2="640" stroke-width="1" stroke="#242A36"/>
+      <line x1="625" y1="552" x2="625" y2="574" stroke-width="1" stroke="#22283A"/>
+      <line x1="575" y1="530" x2="575" y2="552" stroke-width="1" stroke="#22283A"/>
+      <line x1="655" y1="508" x2="655" y2="530" stroke-width="1" stroke="#202636"/>
+      <line x1="620" y1="486" x2="620" y2="508" stroke-width="1" stroke="#202636"/>
+      <line x1="675" y1="464" x2="675" y2="486" stroke-width="1" stroke="#1E2434"/>
+      <line x1="645" y1="442" x2="645" y2="464" stroke-width="1" stroke="#1E2434"/>
+      <line x1="695" y1="420" x2="695" y2="442" stroke-width="1" stroke="#1C2230"/>
+      <line x1="668" y1="398" x2="668" y2="420" stroke-width="1" stroke="#1C2230"/>
+      <line x1="700" y1="376" x2="700" y2="398" stroke-width="1" stroke="#1A202E"/>
+      <line x1="710" y1="354" x2="710" y2="376" stroke-width="1" stroke="#1A202E"/>
+    </g>
+
+    <!-- Main roof right slope -->
+    <polygon points="720,295 1025,645 720,645" fill="url(#roofR)"/>
+    <!-- Shingle rows right (clipped) -->
+    <g clip-path="url(#rRoof)" stroke="#191E28" stroke-linecap="butt">
+      <line x1="720" y1="640" x2="1040" y2="640" stroke-width="2"/>
+      <line x1="720" y1="618" x2="1040" y2="618" stroke-width="1.8"/>
+      <line x1="720" y1="596" x2="1040" y2="596" stroke-width="1.8"/>
+      <line x1="720" y1="574" x2="1040" y2="574" stroke-width="1.8"/>
+      <line x1="720" y1="552" x2="1040" y2="552" stroke-width="1.8"/>
+      <line x1="720" y1="530" x2="1040" y2="530" stroke-width="1.5"/>
+      <line x1="720" y1="508" x2="1040" y2="508" stroke-width="1.5"/>
+      <line x1="720" y1="486" x2="1040" y2="486" stroke-width="1.5"/>
+      <line x1="720" y1="464" x2="1040" y2="464" stroke-width="1.5"/>
+      <line x1="720" y1="442" x2="1040" y2="442" stroke-width="1.3"/>
+      <line x1="720" y1="420" x2="1040" y2="420" stroke-width="1.3"/>
+      <line x1="720" y1="398" x2="1040" y2="398" stroke-width="1.3"/>
+      <line x1="720" y1="376" x2="1040" y2="376" stroke-width="1.2"/>
+      <line x1="720" y1="354" x2="1040" y2="354" stroke-width="1.2"/>
+      <line x1="720" y1="332" x2="1040" y2="332" stroke-width="1.1"/>
+      <line x1="720" y1="310" x2="1040" y2="310" stroke-width="1"/>
+      <!-- Vertical stagger slots -->
+      <line x1="875" y1="596" x2="875" y2="618" stroke-width="1" stroke="#1E2430"/>
+      <line x1="840" y1="574" x2="840" y2="596" stroke-width="1" stroke="#1E2430"/>
+      <line x1="905" y1="618" x2="905" y2="640" stroke-width="1" stroke="#1E2430"/>
+      <line x1="858" y1="552" x2="858" y2="574" stroke-width="1" stroke="#1C2230"/>
+      <line x1="820" y1="530" x2="820" y2="552" stroke-width="1" stroke="#1C2230"/>
+      <line x1="882" y1="508" x2="882" y2="530" stroke-width="1" stroke="#1A202E"/>
+      <line x1="845" y1="486" x2="845" y2="508" stroke-width="1" stroke="#1A202E"/>
+      <line x1="800" y1="464" x2="800" y2="486" stroke-width="1" stroke="#18202C"/>
+      <line x1="770" y1="442" x2="770" y2="464" stroke-width="1" stroke="#18202C"/>
+      <line x1="748" y1="420" x2="748" y2="442" stroke-width="1" stroke="#161E2A"/>
+      <line x1="790" y1="398" x2="790" y2="420" stroke-width="1" stroke="#161E2A"/>
+      <line x1="758" y1="376" x2="758" y2="398" stroke-width="1" stroke="#141C28"/>
+      <line x1="735" y1="354" x2="735" y2="376" stroke-width="1" stroke="#141C28"/>
+    </g>
+
+    <!-- Eave fascia lines -->
+    <line x1="413" y1="645" x2="722" y2="645" stroke="#2A3040" stroke-width="4"/>
+    <line x1="718" y1="645" x2="1027" y2="645" stroke="#242A38" stroke-width="4"/>
+
+    <!-- Ridge cap - yellow gold -->
+    <line x1="710" y1="297" x2="730" y2="297" stroke="#F0BE00" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+    <ellipse cx="720" cy="297" rx="220" ry="55" fill="#F0BE00" opacity=".03"/>
+
+    <!-- Chimney -->
+    <rect x="840" y="345" width="62" height="168" fill="#0D0F13"/>
+    <rect x="833" y="337" width="76" height="18" fill="#191D25"/>
+    <line x1="833" y1="337" x2="909" y2="337" stroke="#252B35" stroke-width="1"/>
+
+    <!-- House windows -->
+    <rect x="480" y="678" width="84" height="64" fill="#0F1218" rx="2"/>
+    <rect x="874" y="678" width="84" height="64" fill="#0F1218" rx="2"/>
+    <line x1="522" y1="678" x2="522" y2="742" stroke="#181D26" stroke-width="1.5"/>
+    <line x1="480" y1="710" x2="564" y2="710" stroke="#181D26" stroke-width="1.5"/>
+    <line x1="916" y1="678" x2="916" y2="742" stroke="#181D26" stroke-width="1.5"/>
+    <line x1="874" y1="710" x2="958" y2="710" stroke="#181D26" stroke-width="1.5"/>
+
+    <!-- Door -->
+    <rect x="668" y="728" width="104" height="172" fill="#0A0C10" rx="2"/>
+    <rect x="680" y="738" width="38" height="52" fill="#101318"/>
+    <rect x="722" y="738" width="38" height="52" fill="#101318"/>
+
+    <!-- Left text-readability fade -->
+    <rect width="1440" height="900" fill="url(#textFade)"/>
+  </svg>
+  <canvas id="rain-canvas"></canvas>
+  <div class="hero-inner">
+    <div>
+      <div class="hero-eyebrow">San Antonio, TX · Roofing Since 2010</div>
+      <h1>
+        <span class="block">When the</span>
+        <span class="block amber">Rain Comes,</span>
+        <span class="block">We Hold.</span>
+      </h1>
+      <p class="hero-sub">Expert roof installation, replacement, and repair across San Antonio. Storm damage, full replacements, insurance claims — we handle it all with 15 years of local experience.</p>
+      <div class="hero-btns">
+        <a class="btn-amber" href="#contact">Get a Free Roof Inspection</a>
+        <a class="btn-ghost" href="tel:+12105550394">📞 Call Now</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-num">1,500+</div>
+          <div class="hero-stat-lbl">Roofs Replaced</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">15+</div>
+          <div class="hero-stat-lbl">Years Local</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">5★</div>
+          <div class="hero-stat-lbl">Google Rating</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-form-card">
+      <div class="hfc-title">Request Your Free Inspection</div>
+      <div class="hfc-sub">No obligation · We respond within 24 hrs</div>
+      <form onsubmit="handleSubmit(event)">
+        <div class="frow">
+          <div class="fg"><label>First Name *</label><input type="text" placeholder="John" required /></div>
+          <div class="fg"><label>Last Name *</label><input type="text" placeholder="Smith" required /></div>
+        </div>
+        <div class="fg"><label>Phone *</label><input type="tel" placeholder="(210) 555-0000" required /></div>
+        <div class="fg"><label>Email</label><input type="email" placeholder="john@email.com" /></div>
+        <div class="fg">
+          <label>Service Needed</label>
+          <select>
+            <option value="">Select a service...</option>
+            <option>Free Roof Inspection</option>
+            <option>Leak Repair</option>
+            <option>Roof Replacement</option>
+            <option>Storm Damage / Insurance Claim</option>
+            <option>Metal Roofing</option>
+            <option>Emergency Tarping</option>
+            <option>Commercial Roofing</option>
+            <option>Not Sure</option>
+          </select>
+        </div>
+        <div class="fg"><label>Describe the Issue</label><textarea placeholder="Tell us what's going on — leaking, storm damage, age of roof... any details help."></textarea></div>
+        <button type="submit" class="btn-submit-hero">Send My Free Inspection Request</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST TICKER -->
+<div class="ticker-wrap">
+  <div class="ticker-track">
+    <div class="t-item"><span class="t-dot"></span>Licensed &amp; Insured</div>
+    <div class="t-item"><span class="t-dot"></span>Free Roof Inspections</div>
+    <div class="t-item"><span class="t-dot"></span>Insurance Claim Assistance</div>
+    <div class="t-item"><span class="t-dot"></span>Manufacturer Certified</div>
+    <div class="t-item"><span class="t-dot"></span>24/7 Emergency Service</div>
+    <div class="t-item"><span class="t-dot"></span>Locally Owned &amp; Operated</div>
+    <div class="t-item"><span class="t-dot"></span>Up to 50-Year Warranty</div>
+    <div class="t-item"><span class="t-dot"></span>1,500+ Roofs Replaced</div>
+    <div class="t-item"><span class="t-dot"></span>Licensed &amp; Insured</div>
+    <div class="t-item"><span class="t-dot"></span>Free Roof Inspections</div>
+    <div class="t-item"><span class="t-dot"></span>Insurance Claim Assistance</div>
+    <div class="t-item"><span class="t-dot"></span>Manufacturer Certified</div>
+    <div class="t-item"><span class="t-dot"></span>24/7 Emergency Service</div>
+    <div class="t-item"><span class="t-dot"></span>Locally Owned &amp; Operated</div>
+    <div class="t-item"><span class="t-dot"></span>Up to 50-Year Warranty</div>
+    <div class="t-item"><span class="t-dot"></span>1,500+ Roofs Replaced</div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services" class="section darker">
+  <div class="center reveal">
+    <div class="eyebrow" style="justify-content:center;">What We Do</div>
+    <h2 class="sh">Complete Roofing Services</h2>
+    <p class="sp">From a single shingle to a full commercial replacement — every roofing service your San Antonio property needs.</p>
+  </div>
+  <div class="svc-grid">
+    <div class="svc-card reveal d1">
+      <div class="svc-num">01</div>
+      <div class="svc-icon">🔍</div>
+      <h3>Roof Inspections</h3>
+      <p>Comprehensive free inspections to assess condition, identify damage, and give you an honest assessment — no pressure, no obligation.</p>
+    </div>
+    <div class="svc-card reveal d2">
+      <div class="svc-num">02</div>
+      <div class="svc-icon">💧</div>
+      <h3>Leak Repair</h3>
+      <p>Fast, effective leak diagnosis and repair. We find the source — not just the symptom — and fix it right so it doesn't come back.</p>
+    </div>
+    <div class="svc-card reveal d3">
+      <div class="svc-num">03</div>
+      <div class="svc-icon">🏠</div>
+      <h3>Roof Replacement</h3>
+      <p>Full tear-off and re-roof installation with premium materials. We handle all permitting, cleanup, and warranty documentation.</p>
+    </div>
+    <div class="svc-card reveal d1">
+      <div class="svc-num">04</div>
+      <div class="svc-icon">🔩</div>
+      <h3>Metal Roofing</h3>
+      <p>Standing seam and corrugated metal systems built to last 40–70 years. Energy efficient, low maintenance, and built to outlast any storm.</p>
+    </div>
+    <div class="svc-card reveal d2">
+      <div class="svc-num">05</div>
+      <div class="svc-icon">🌩️</div>
+      <h3>Storm Damage &amp; Insurance</h3>
+      <p>Hail, wind, and impact damage assessment and repair. We document everything and work directly with your insurance adjuster.</p>
+    </div>
+    <div class="svc-card reveal d3">
+      <div class="svc-num">06</div>
+      <div class="svc-icon">⛺</div>
+      <h3>Emergency Tarping</h3>
+      <p>24/7 emergency tarp installation after storm damage or sudden leaks. We stop the damage immediately while permanent repairs are arranged.</p>
+    </div>
+    <div class="svc-card reveal d1">
+      <div class="svc-num">07</div>
+      <div class="svc-icon">🏚️</div>
+      <h3>Shingle Roofing</h3>
+      <p>Architectural and 3-tab shingle installation from top manufacturers. Dozens of styles and colors, with full manufacturer warranty coverage.</p>
+    </div>
+    <div class="svc-card reveal d2">
+      <div class="svc-num">08</div>
+      <div class="svc-icon">📋</div>
+      <h3>Insurance Claim Assistance</h3>
+      <p>We guide you through the entire insurance claim process — from initial inspection report to final payout — so you get what you deserve.</p>
+    </div>
+    <div class="svc-card reveal d3">
+      <div class="svc-num">09</div>
+      <div class="svc-icon">🏢</div>
+      <h3>Commercial Roofing</h3>
+      <p>Flat roof systems, TPO, EPDM, and modified bitumen for commercial properties. Full installation, maintenance, and restoration programs.</p>
+    </div>
+  </div>
+</section>
+
+<!-- OFFER BAND -->
+<div class="offer-band">
+  <div>
+    <h2>Free Inspection + $200 Off Any Replacement</h2>
+    <p>Schedule your free no-obligation roof inspection this month and receive $200 off your replacement if needed. Limited spots available.</p>
+  </div>
+  <a class="btn-dark" href="#contact">Claim This Offer</a>
+</div>
+
+<!-- WHY US / ABOUT -->
+<section id="about" class="section dark">
+  <div style="max-width:1200px;margin:0 auto;">
+    <div class="reveal" style="margin-bottom:56px;">
+      <div class="eyebrow">About Rain Be Gone</div>
+      <h2 class="sh">San Antonio's Roofing<br>Specialists</h2>
+      <p class="sp">For over 15 years, Rain Be Gone Roofing has protected San Antonio homes and businesses. We're not storm chasers or out-of-towners — we live here, we're licensed here, and we're here when you need us most.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal d1">
+        <div class="why-num">15</div>
+        <h3>Years of Local Experience</h3>
+        <p>Over 1,500 roofs replaced across San Antonio. We know this region's climate, building codes, and insurance landscape inside and out.</p>
+      </div>
+      <div class="why-card reveal d2">
+        <div class="why-num">50</div>
+        <h3>Year Manufacturer Warranties</h3>
+        <p>As a certified installer for leading roofing brands, we can offer the strongest available manufacturer warranties — up to 50 years on materials.</p>
+      </div>
+      <div class="why-card reveal d3">
+        <div class="why-num">3×</div>
+        <h3>Insurance Claim Maximizers</h3>
+        <p>We work with all major insurance companies and help you maximize your claim. Our clients have seen settlements triple after we documented overlooked damage.</p>
+      </div>
+      <div class="why-card reveal d4">
+        <div class="why-num">24/7</div>
+        <h3>Emergency Response</h3>
+        <p>We answer our phones, return calls, and show up when scheduled. Storm season or not — you'll always know where your job stands and who to call.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="section darker">
+  <div class="center reveal" style="margin-bottom:56px;">
+    <div class="eyebrow" style="justify-content:center;">Customer Reviews</div>
+    <h2 class="sh">What San Antonio Says</h2>
+    <p class="sp">Real reviews from real homeowners who trusted Rain Be Gone Roofing to protect their homes.</p>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card reveal d1">
+      <div class="tq">"</div>
+      <div class="t-stars">★★★★★</div>
+      <p class="t-text">After the hail storm in April, Rain Be Gone came out the next morning, assessed the damage thoroughly, and helped us file our insurance claim. The whole roof was replaced within 10 days and it looks incredible. Zero stress from start to finish.</p>
+      <div class="t-rev"><div class="t-av">CH</div><div><div class="t-name">Carol H.</div><div class="t-loc">Stone Oak, San Antonio</div></div></div>
+    </div>
+    <div class="testi-card reveal d2">
+      <div class="tq">"</div>
+      <div class="t-stars">★★★★★</div>
+      <p class="t-text">I had a persistent leak that three other roofers couldn't find the source of. Rain Be Gone found it in 20 minutes, explained exactly what was causing it, and fixed it that same day. No more leak. Finally. Highly, highly recommend.</p>
+      <div class="t-rev"><div class="t-av">PM</div><div><div class="t-name">Paul M.</div><div class="t-loc">Alamo Ranch, San Antonio</div></div></div>
+    </div>
+    <div class="testi-card reveal d3">
+      <div class="tq">"</div>
+      <div class="t-stars">★★★★★</div>
+      <p class="t-text">The metal roof they installed is absolutely beautiful and the quality of work is top notch. They finished a day early, cleaned up the entire property, and walked us through the full warranty documentation. These guys are pros.</p>
+      <div class="t-rev"><div class="t-av">NK</div><div><div class="t-name">Nicole K.</div><div class="t-loc">Helotes, TX</div></div></div>
+    </div>
+    <div class="testi-card reveal d1">
+      <div class="tq">"</div>
+      <div class="t-stars">★★★★★</div>
+      <p class="t-text">Our insurance adjuster initially lowballed the claim. Rain Be Gone's team stepped in, documented additional damage we didn't even know was there, and the final settlement was over three times the first offer. That alone was worth everything.</p>
+      <div class="t-rev"><div class="t-av">FS</div><div><div class="t-name">Frank S.</div><div class="t-loc">Converse, TX</div></div></div>
+    </div>
+    <div class="testi-card reveal d2">
+      <div class="tq">"</div>
+      <div class="t-stars">★★★★★</div>
+      <p class="t-text">Called at 9pm after a storm punched a hole through my roof. They had a tarp installed by midnight and a full replacement quote by the next morning. That kind of response is rare — I'm a customer for life.</p>
+      <div class="t-rev"><div class="t-av">TN</div><div><div class="t-name">Teresa N.</div><div class="t-loc">Leon Valley, TX</div></div></div>
+    </div>
+    <div class="testi-card reveal d3">
+      <div class="tq">"</div>
+      <div class="t-stars">★★★★★</div>
+      <p class="t-text">Used them for a commercial flat roof replacement on our warehouse. On time, within budget, and the crew was professional every single day. The building owner was so impressed he's planning to use them on two other properties.</p>
+      <div class="t-rev"><div class="t-av">JD</div><div><div class="t-name">Jorge D.</div><div class="t-loc">South San Antonio</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="section dark">
+  <div class="center reveal" style="margin-bottom:52px;">
+    <div class="eyebrow" style="justify-content:center;">FAQ</div>
+    <h2 class="sh">Roofing Questions Answered</h2>
+    <p class="sp">Common questions from San Antonio homeowners about roofing services, costs, and the process.</p>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">How do I know if I need a repair or full replacement? <span class="faq-ic">+</span></div>
+      <div class="faq-a">The best way is a professional inspection — which we offer for free. In general, if your roof is under 15 years old with isolated damage, repairs may be sufficient. If it's over 20 years old or has widespread damage, replacement is often more cost-effective. We'll give you an honest, pressure-free recommendation.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Does homeowner's insurance typically cover roof damage? <span class="faq-ic">+</span></div>
+      <div class="faq-a">In most cases, yes — especially for storm, wind, and hail damage. Most standard homeowner's insurance covers sudden damage from weather events. We work directly with insurance adjusters and help you document all damage properly to maximize your payout.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">How long does a roof replacement take? <span class="faq-ic">+</span></div>
+      <div class="faq-a">Most standard residential roofs in San Antonio are completed in 1–2 days. Larger homes, metal roofing, or complex roof designs may take 3–5 days. We'll give you a firm completion timeline before we start and keep you updated throughout.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">What roofing materials do you install? <span class="faq-ic">+</span></div>
+      <div class="faq-a">We install architectural and 3-tab asphalt shingles, standing seam metal roofing, corrugated metal panels, and commercial flat roof systems including TPO and EPDM. We carry products from top-tier manufacturers and offer options to fit every budget and style.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Do you offer any warranties? <span class="faq-ic">+</span></div>
+      <div class="faq-a">Yes. All of our installations come with a workmanship warranty from Rain Be Gone Roofing, plus manufacturer warranties on materials ranging from 25 to 50 years. As a certified installer for leading brands, we can extend the strongest possible manufacturer warranties to our customers.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">What should I do if my roof is actively leaking right now? <span class="faq-ic">+</span></div>
+      <div class="faq-a">Call us immediately at (210) 555-0394. We offer 24/7 emergency tarping for active leaks and storm damage. Move valuables away from the leak area, place buckets to catch water, and take photos of any interior damage for your insurance claim — then call us right away.</div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE AREAS -->
+<section id="areas" class="section darker">
+  <div class="reveal" style="margin-bottom:48px;">
+    <div class="eyebrow">Where We Work</div>
+    <h2 class="sh">Serving San Antonio<br>&amp; Surrounding Region</h2>
+    <p class="sp">Rain Be Gone Roofing serves residential and commercial properties throughout Bexar County and the surrounding communities.</p>
+  </div>
+  <div class="areas-pills">
+    <span class="area-pill">San Antonio</span>
+    <span class="area-pill">Stone Oak</span>
+    <span class="area-pill">Alamo Heights</span>
+    <span class="area-pill">Alamo Ranch</span>
+    <span class="area-pill">Helotes</span>
+    <span class="area-pill">Leon Valley</span>
+    <span class="area-pill">Boerne</span>
+    <span class="area-pill">Converse</span>
+    <span class="area-pill">Universal City</span>
+    <span class="area-pill">Schertz</span>
+    <span class="area-pill">Cibolo</span>
+    <span class="area-pill">New Braunfels</span>
+    <span class="area-pill">Live Oak</span>
+    <span class="area-pill">Selma</span>
+    <span class="area-pill">Hollywood Park</span>
+    <span class="area-pill">Shavano Park</span>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section dark">
+  <div class="contact-wrap">
+    <div class="contact-info reveal">
+      <div class="eyebrow">Free Inspection &amp; Quote</div>
+      <h2 class="sh">Get Your Roof<br>Inspected Today</h2>
+      <p class="sp">Whether you have a leak, storm damage, or just want to know the condition of your roof — we'll schedule your free inspection within 24 hours.</p>
+      <div class="c-item">
+        <div class="c-icon">📞</div>
+        <div class="c-text"><a href="tel:+12105550394">(210) 555-0394</a><small>24/7 for emergencies</small></div>
+      </div>
+      <div class="c-item">
+        <div class="c-icon">✉️</div>
+        <div class="c-text"><a href="mailto:info@rainbegoneroof.com">info@rainbegoneroof.com</a><small>We reply within a few hours</small></div>
+      </div>
+      <div class="c-item">
+        <div class="c-icon">🕐</div>
+        <div class="c-text" style="color:var(--mist);">Mon–Fri 7am–6pm · Sat 8am–3pm<small>24/7 Emergency Line Available</small></div>
+      </div>
+      <div class="c-item">
+        <div class="c-icon">📍</div>
+        <div class="c-text" style="color:var(--mist);">San Antonio, TX 78256<small>Serving Greater Bexar County</small></div>
+      </div>
+    </div>
+    <div class="contact-form-card reveal d2">
+      <div class="cform-title">Request Your Free Inspection</div>
+      <form onsubmit="handleSubmit(event)">
+        <div class="frow">
+          <div class="fg"><label>First Name *</label><input type="text" placeholder="John" required /></div>
+          <div class="fg"><label>Last Name *</label><input type="text" placeholder="Smith" required /></div>
+        </div>
+        <div class="fg"><label>Phone *</label><input type="tel" placeholder="(210) 555-0000" required /></div>
+        <div class="fg"><label>Email</label><input type="email" placeholder="john@email.com" /></div>
+        <div class="fg">
+          <label>Service Needed</label>
+          <select>
+            <option value="">Select a service...</option>
+            <option>Free Roof Inspection</option>
+            <option>Leak Repair</option>
+            <option>Roof Replacement</option>
+            <option>Shingle Roofing</option>
+            <option>Metal Roofing</option>
+            <option>Storm Damage / Insurance Claim</option>
+            <option>Emergency Tarping</option>
+            <option>Commercial Roofing</option>
+            <option>Not Sure</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label>Property Type</label>
+          <select>
+            <option value="">Select...</option>
+            <option>Single Family Home</option>
+            <option>Multi-Family / Duplex</option>
+            <option>Commercial Property</option>
+            <option>Mobile / Manufactured Home</option>
+          </select>
+        </div>
+        <div class="fg"><label>Describe the Issue</label><textarea placeholder="Tell us what's going on — leaking, storm damage, age of roof... any detail helps us prepare."></textarea></div>
+        <button type="submit" class="btn-submit">Send My Free Inspection Request</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-grid">
+    <div>
+      <a class="foot-logo" href="#"><em>Rain Be Gone</em> Roofing</a>
+      <p class="foot-p">San Antonio's trusted local roofing contractor. Licensed, insured, and dedicated to protecting your home. Call 24/7 for emergencies.</p>
+    </div>
+    <div class="foot-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">Roof Replacement</a></li>
+        <li><a href="#services">Leak Repair</a></li>
+        <li><a href="#services">Metal Roofing</a></li>
+        <li><a href="#services">Storm Damage</a></li>
+        <li><a href="#services">Insurance Claims</a></li>
+        <li><a href="#services">Commercial Roofing</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#areas">Service Areas</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2025 Rain Be Gone Roofing · San Antonio, TX</span>
+    <span>Licensed &amp; Insured · 24/7 Emergency · Locally Owned</span>
+  </div>
+</footer>
+
+<script>
+  /* ── NAV ── */
+  function toggleMenu() {
+    const m = document.getElementById('mobileMenu');
+    m.style.display = m.style.display === 'flex' ? 'none' : 'flex';
+  }
+
+  /* ── FAQ ── */
+  function toggleFaq(el) {
+    const item = el.closest('.faq-item');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+
+  /* ── FORM ── */
+  function handleSubmit(e) {
+    e.preventDefault();
+    const btn = e.target.querySelector('button[type="submit"]');
+    btn.textContent = 'Request Sent — We\'ll contact you within 24 hours.';
+    btn.style.background = '#2E6B3E';
+    btn.style.color = '#fff';
+    btn.disabled = true;
+  }
+
+
+  /* ── HOUSES + RAIN ── */
+  (function () {
+    const canvas = document.getElementById('rain-canvas');
+    const ctx    = canvas.getContext('2d');
+    let W, H;
+
+    function resize() {
+      W = canvas.width  = canvas.offsetWidth;
+      H = canvas.height = canvas.offsetHeight;
+    }
+    window.addEventListener('resize', resize);
+    resize();
+
+    /* color helpers */
+    function hexRgb(h) { return [parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)]; }
+    function dk(hex, f) { const [r,g,b]=hexRgb(hex); return `rgb(${(r*(1-f))|0},${(g*(1-f))|0},${(b*(1-f))|0})`; }
+
+    /* house definitions — normalized (0-1) coords */
+    const HOUSES = [
+      { cx:0.20, base:0.965, hw:0.088, wh:0.24, rh:0.130, rc:'#1E2530', wc:'#2B3348', dc:'#1A2038', trim:'#F0BE00' },
+      { cx:0.50, base:0.965, hw:0.100, wh:0.27, rh:0.150, rc:'#191D24', wc:'#22272E', dc:'#161A20', trim:'#F0BE00' },
+      { cx:0.80, base:0.965, hw:0.088, wh:0.24, rh:0.130, rc:'#1C1A2C', wc:'#28263A', dc:'#181628', trim:'#F0BE00' }
+    ];
+
+    /* convert normalised house def → pixel geometry */
+    function geom(h) {
+      const cx=h.cx*W, by=h.base*H, hw=h.hw*W, wh=h.wh*H, rh=h.rh*H, ov=h.hw*W*0.1;
+      return { cx, by, hw, wh, rh, ov,
+        eaveY: by-wh, peakY: by-wh-rh,
+        leftX: cx-hw-ov, rightX: cx+hw+ov,
+        wallL: cx-hw, wallR: cx+hw };
+    }
+
+    /* draw one raker-style roofing house */
+    function drawHouse(h) {
+      const { cx,by,hw,wh,rh,ov,eaveY,peakY,leftX,rightX } = geom(h);
+      const roofH = eaveY - peakY;
+
+      /* ── foundation ── */
+      ctx.fillStyle = '#07090C';
+      ctx.fillRect(cx-hw-7, by, hw*2+14, 11);
+
+      /* ── walls with horizontal siding ── */
+      ctx.fillStyle = h.wc;
+      ctx.fillRect(cx-hw, eaveY, hw*2, wh);
+      ctx.save();
+      ctx.beginPath(); ctx.rect(cx-hw, eaveY, hw*2, wh); ctx.clip();
+      ctx.strokeStyle = 'rgba(0,0,0,0.18)'; ctx.lineWidth = 0.9;
+      for (let sy=eaveY+7; sy<by; sy+=7) {
+        ctx.beginPath(); ctx.moveTo(cx-hw, sy); ctx.lineTo(cx+hw, sy); ctx.stroke();
+      }
+      ctx.restore();
+
+      /* ── roof: clip to triangle, fill base, draw shingle courses ── */
+      ctx.save();
+      ctx.beginPath();
+      ctx.moveTo(cx, peakY-1);
+      ctx.lineTo(leftX-2, eaveY+1);
+      ctx.lineTo(rightX+2, eaveY+1);
+      ctx.closePath();
+      ctx.clip();
+      /* base fill */
+      ctx.fillStyle = h.rc; ctx.fill();
+      /* shingle course shadow bands */
+      const cH = Math.max(7, roofH/9);
+      for (let i=0; i*cH < roofH+cH; i++) {
+        const bandY = eaveY - i*cH;
+        if (i%2===0) {
+          ctx.fillStyle='rgba(0,0,0,0.14)';
+          ctx.fillRect(leftX-12, bandY-cH*0.7, (rightX-leftX)+24, cH*0.7);
+        }
+        /* course line (shadow under leading edge) */
+        ctx.strokeStyle='rgba(0,0,0,0.38)'; ctx.lineWidth=1.1;
+        ctx.beginPath(); ctx.moveTo(leftX-12,bandY); ctx.lineTo(rightX+12,bandY); ctx.stroke();
+        /* subtle highlight above course line */
+        ctx.strokeStyle='rgba(255,255,255,0.04)'; ctx.lineWidth=0.7;
+        ctx.beginPath(); ctx.moveTo(leftX-12,bandY-1.5); ctx.lineTo(rightX+12,bandY-1.5); ctx.stroke();
+      }
+      ctx.restore();
+
+      /* ── rake boards along roof slopes ── */
+      ctx.strokeStyle = h.trim; ctx.lineWidth = 2.5; ctx.lineCap='round';
+      ctx.beginPath(); ctx.moveTo(cx,peakY); ctx.lineTo(leftX,eaveY); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(cx,peakY); ctx.lineTo(rightX,eaveY); ctx.stroke();
+      ctx.lineCap='butt';
+
+      /* ── ridge cap ── */
+      ctx.strokeStyle = h.trim; ctx.lineWidth = 4.5; ctx.lineCap='round';
+      ctx.beginPath(); ctx.moveTo(cx-hw*0.11,peakY); ctx.lineTo(cx+hw*0.11,peakY); ctx.stroke();
+      ctx.strokeStyle='rgba(255,255,255,0.18)'; ctx.lineWidth=1.5;
+      ctx.beginPath(); ctx.moveTo(cx-hw*0.09,peakY-1); ctx.lineTo(cx+hw*0.09,peakY-1); ctx.stroke();
+      ctx.lineCap='butt';
+
+      /* ── fascia / gutter ── */
+      ctx.fillStyle = h.trim;
+      ctx.fillRect(leftX-2, eaveY, rightX-leftX+4, 5);
+      /* gutter drip shadow */
+      ctx.fillStyle='rgba(0,0,0,0.3)';
+      ctx.fillRect(leftX-2, eaveY+5, rightX-leftX+4, 3);
+
+
+      /* ── upper windows × 2 ── */
+      const uw=hw*0.35, uh=wh*0.20, uwy=eaveY+wh*0.10;
+      [cx-hw*0.48, cx+hw*0.13].forEach(wx => {
+        ctx.fillStyle=h.trim; ctx.fillRect(wx-3,uwy-3,uw+6,uh+6);
+        const wg=ctx.createRadialGradient(wx+uw/2,uwy+uh/2,1,wx+uw/2,uwy+uh/2,uw*0.9);
+        wg.addColorStop(0,'#FFD040'); wg.addColorStop(1,'#B05800');
+        ctx.fillStyle=wg; ctx.fillRect(wx,uwy,uw,uh);
+        ctx.strokeStyle='rgba(255,255,255,0.28)'; ctx.lineWidth=1.5;
+        ctx.beginPath(); ctx.moveTo(wx+uw/2,uwy); ctx.lineTo(wx+uw/2,uwy+uh); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(wx,uwy+uh/2); ctx.lineTo(wx+uw,uwy+uh/2); ctx.stroke();
+      });
+
+      /* ── lower windows × 2 ── */
+      const lw=hw*0.27, lh=wh*0.23, lwy=eaveY+wh*0.55;
+      [cx-hw+hw*0.09, cx+hw-hw*0.09-lw].forEach(wx => {
+        ctx.fillStyle=h.trim; ctx.fillRect(wx-3,lwy-3,lw+6,lh+6);
+        ctx.fillStyle=dk(h.wc,0.45); ctx.fillRect(wx,lwy,lw,lh);
+        ctx.strokeStyle='rgba(255,255,255,0.18)'; ctx.lineWidth=1;
+        ctx.beginPath(); ctx.moveTo(wx+lw/2,lwy); ctx.lineTo(wx+lw/2,lwy+lh); ctx.stroke();
+      });
+
+      /* ── door ── */
+      const dw=hw*0.33, dh=wh*0.44, ddx=cx-dw/2, ddy=by-dh;
+      ctx.fillStyle=h.trim; ctx.fillRect(ddx-3,ddy-3,dw+6,dh+3);
+      ctx.fillStyle=h.dc; ctx.fillRect(ddx,ddy,dw,dh);
+      ctx.fillStyle='rgba(0,0,0,0.22)';
+      ctx.fillRect(ddx+dw*0.1,ddy+dh*0.06,dw*0.8,dh*0.34);
+      ctx.fillRect(ddx+dw*0.1,ddy+dh*0.47,dw*0.8,dh*0.33);
+      ctx.fillStyle=h.trim;
+      ctx.beginPath(); ctx.arc(ddx+dw*0.76,ddy+dh*0.58,3,0,Math.PI*2); ctx.fill();
+    }
+
+    /* line-segment intersection → returns {t, x, y} or null */
+    function isect(ax,ay,bx,by,cx,cy,dx,dy) {
+      const d1x=bx-ax, d1y=by-ay, d2x=dx-cx, d2y=dy-cy;
+      const den=d1x*d2y-d1y*d2x;
+      if (Math.abs(den)<1e-8) return null;
+      const t=((cx-ax)*d2y-(cy-ay)*d2x)/den;
+      const u=((cx-ax)*d1y-(cy-ay)*d1x)/den;
+      if (t>=0&&t<=1&&u>=0&&u<=1) return {t, x:ax+t*d1x, y:ay+t*d1y};
+      return null;
+    }
+
+    /* splash particles */
+    const splashes = [];
+    function splash(x, y) {
+      for (let i=0;i<4;i++) {
+        const a=-Math.PI/2+(Math.random()-.5)*Math.PI*0.85;
+        const s=0.8+Math.random()*2.2;
+        splashes.push({x, y, vx:Math.cos(a)*s, vy:Math.sin(a)*s-1.2, life:1, decay:0.09+Math.random()*0.06});
+      }
+    }
+
+    /* rain drops — 3 layers */
+    const drops = [];
+    for (let i=0;i<80;i++) drops.push({x:Math.random()*1.3,y:Math.random(),speed:0.005+Math.random()*0.003,len:35+Math.random()*45,w:0.6,op:0.06+Math.random()*0.09});
+    for (let i=0;i<55;i++) drops.push({x:Math.random()*1.3,y:Math.random(),speed:0.003+Math.random()*0.0022,len:65+Math.random()*70,w:1.0,op:0.10+Math.random()*0.13});
+    for (let i=0;i<30;i++) drops.push({x:Math.random()*1.3,y:Math.random(),speed:0.0018+Math.random()*0.0015,len:95+Math.random()*110,w:1.6,op:0.14+Math.random()*0.18});
+
+    const ANG=(-78*Math.PI/180), cosA=Math.cos(ANG), sinA=Math.sin(ANG);
+
+    function draw() {
+      ctx.clearRect(0,0,W,H);
+
+      /* sky gradient — covers the SVG layer beneath */
+      const sg=ctx.createLinearGradient(0,0,0,H);
+      sg.addColorStop(0,'#020304'); sg.addColorStop(1,'#090B10');
+      ctx.fillStyle=sg; ctx.fillRect(0,0,W,H);
+
+      /* stars */
+      [[.57,.05,1.5,.42],[.67,.08,1,.32],[.75,.03,1.5,.38],[.82,.11,1,.28],
+       [.90,.06,1.5,.36],[.96,.14,1,.22],[.61,.18,1,.25],[.73,.02,1.5,.4],
+       [.79,.19,1,.20],[.87,.27,1.5,.30],[.93,.08,1,.18]].forEach(([sx,sy,r,op])=>{
+        ctx.beginPath(); ctx.arc(sx*W,sy*H,r,0,Math.PI*2);
+        ctx.fillStyle=`rgba(255,255,255,${op})`; ctx.fill();
+      });
+
+      /* ground strip */
+      ctx.fillStyle='#0A0C0F'; ctx.fillRect(0,H*0.963,W,H*0.037);
+
+      /* houses */
+      HOUSES.forEach(drawHouse);
+
+      /* left-side readability fade */
+      const fade=ctx.createLinearGradient(0,0,W*0.56,0);
+      fade.addColorStop(0,'rgba(6,7,8,0.90)');
+      fade.addColorStop(0.36,'rgba(6,7,8,0.60)');
+      fade.addColorStop(0.65,'rgba(6,7,8,0.08)');
+      fade.addColorStop(1,'rgba(6,7,8,0)');
+      ctx.fillStyle=fade; ctx.fillRect(0,0,W,H);
+
+      /* roof collision geometry */
+      const roofs = HOUSES.map(geom);
+
+      /* rain */
+      drops.forEach(d => {
+        const x1=d.x*W, y1=d.y*H;
+        const x2=x1+cosA*d.len, y2=y1+sinA*d.len;
+        let ex=x2, ey=y2, minT=1;
+
+        let hideDrop = false;
+        roofs.forEach(r => {
+          let h;
+          /* roof slopes */
+          h = isect(x1,y1,x2,y2, r.cx,r.peakY, r.leftX,r.eaveY);
+          if (h&&h.t<minT){minT=h.t;ex=h.x;ey=h.y;}
+          h = isect(x1,y1,x2,y2, r.cx,r.peakY, r.rightX,r.eaveY);
+          if (h&&h.t<minT){minT=h.t;ex=h.x;ey=h.y;}
+          /* eave / fascia line */
+          h = isect(x1,y1,x2,y2, r.leftX,r.eaveY, r.rightX,r.eaveY);
+          if (h&&h.t<minT){minT=h.t;ex=h.x;ey=h.y;}
+          /* left & right wall faces */
+          h = isect(x1,y1,x2,y2, r.wallL,r.eaveY, r.wallL,r.by);
+          if (h&&h.t<minT){minT=h.t;ex=h.x;ey=h.y;}
+          h = isect(x1,y1,x2,y2, r.wallR,r.eaveY, r.wallR,r.by);
+          if (h&&h.t<minT){minT=h.t;ex=h.x;ey=h.y;}
+          /* if drop head is already inside the wall box → hide entirely */
+          if (x1>=r.wallL && x1<=r.wallR && y1>=r.eaveY && y1<=r.by) hideDrop=true;
+          /* if drop head is inside the roof triangle → hide entirely */
+          if (y1>=r.peakY && y1<=r.eaveY) {
+            const frac=(y1-r.peakY)/(r.eaveY-r.peakY);
+            if (x1>=r.cx+(r.leftX-r.cx)*frac && x1<=r.cx+(r.rightX-r.cx)*frac) hideDrop=true;
+          }
+        });
+
+        if (hideDrop) { d.y+=d.speed; d.x-=d.speed*0.16; if(d.y>1.12){d.y=-0.18-Math.random()*0.1;d.x=Math.random()*1.3;} if(d.x<-0.12)d.x=1.2; return; }
+        if (minT<1 && Math.random()<0.055) splash(ex,ey);
+
+        const g=ctx.createLinearGradient(x1,y1,ex,ey);
+        g.addColorStop(0,`rgba(155,185,215,0)`);
+        g.addColorStop(0.25,`rgba(155,185,215,${d.op})`);
+        g.addColorStop(1,`rgba(155,185,215,0)`);
+        ctx.beginPath(); ctx.moveTo(x1,y1); ctx.lineTo(ex,ey);
+        ctx.strokeStyle=g; ctx.lineWidth=d.w; ctx.stroke();
+
+        d.y+=d.speed; d.x-=d.speed*0.16;
+        if(d.y>1.12){d.y=-0.18-Math.random()*0.1;d.x=Math.random()*1.3;}
+        if(d.x<-0.12) d.x=1.2;
+      });
+
+      /* splashes */
+      for(let i=splashes.length-1;i>=0;i--){
+        const s=splashes[i];
+        ctx.beginPath(); ctx.arc(s.x,s.y,Math.max(0,1.8*s.life),0,Math.PI*2);
+        ctx.fillStyle=`rgba(155,185,215,${s.life*0.55})`; ctx.fill();
+        s.x+=s.vx; s.y+=s.vy; s.vy+=0.22; s.life-=s.decay;
+        if(s.life<=0) splashes.splice(i,1);
+      }
+
+      requestAnimationFrame(draw);
+    }
+    draw();
+  })();
+
+  /* ── SCROLL REVEAL ── */
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('vis'); });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
